@@ -1,0 +1,123 @@
+.App {
+  text-align: center;
+  min-height: 100vh;
+  background: radial-gradient(circle at top, #2d2f45 0%, #11131f 70%);
+  color: #f5f5f8;
+}
+
+.App-header {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+.profile-card {
+  max-width: 700px;
+  width: 100%;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 24px;
+  padding: 40px 36px;
+  background: rgba(30, 33, 58, 0.84);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.35);
+}
+
+.profile-card h1 {
+  margin: 0 0 16px;
+  font-size: clamp(2.4rem, 4vw, 3.6rem);
+  letter-spacing: 0.05em;
+}
+
+.subtitle {
+  margin: 0 0 24px;
+  font-size: 1.15rem;
+  color: #b8c1ff;
+}
+
+.profile-card p {
+  line-height: 1.8;
+  font-size: 1rem;
+  max-width: 620px;
+  margin: 0 auto 28px;
+}
+
+.content-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+  margin-top: 32px;
+}
+
+.section-card {
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 20px;
+  padding: 24px;
+  text-align: left;
+}
+
+.section-card h2 {
+  margin: 0 0 18px;
+  font-size: 1.45rem;
+  color: #e8ecff;
+}
+
+.list-item,
+.project-item {
+  margin-bottom: 18px;
+}
+
+.list-item h3,
+.project-item h3 {
+  margin: 0 0 6px;
+  font-size: 1.05rem;
+}
+
+.list-item p,
+.project-item p {
+  margin: 0;
+  color: #c9d1ff;
+  line-height: 1.6;
+}
+
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  justify-content: center;
+}
+
+.links a {
+  display: inline-block;
+  padding: 14px 22px;
+  border-radius: 999px;
+  text-decoration: none;
+  font-weight: 600;
+  color: #ffffff;
+  background: linear-gradient(135deg, #5f8bff, #8f6bff);
+  transition: transform 180ms ease, box-shadow 180ms ease, opacity 180ms ease;
+}
+
+.links a:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 14px 28px rgba(95, 139, 255, 0.28);
+  opacity: 0.95;
+}
+
+@media (max-width: 920px) {
+  .content-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .profile-card {
+    padding: 32px 24px;
+  }
+
+  .links {
+    flex-direction: column;
+    gap: 12px;
+  }
+}
